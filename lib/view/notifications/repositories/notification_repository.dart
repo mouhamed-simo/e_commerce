@@ -1,0 +1,36 @@
+import 'package:e_commerce/view/notifications/models/notification_type.dart';
+
+class NotificationRepository {
+  List<NotificationItem> getNotifications() {
+    return [
+      NotificationItem(
+        title: 'Order Confirmed!',
+        message: ' Your order #12345 has been confirmed and is being processed',
+        time: '2 mimutes ago',
+        type: NotificationType.order,
+        isRead: false,
+      ),
+      NotificationItem(
+        title: 'Special Offer!',
+        message: 'Get 20% off on all shoes this weekend!' ,
+        time: '1 hour ago',
+        type: NotificationType.promo,
+        isRead: true,
+      ),
+      NotificationItem(
+        title: 'Out for Delivery',
+        message: ' Your order #12345 is out for delivery',
+        time: '3 hours ago',
+        type: NotificationType.delivery,
+        isRead: true,
+      ),
+      NotificationItem(
+        title: 'Payment Successful',
+        message: ' Payment for order #43232 was successful',
+        time: '2 mimutes ago',
+        type: NotificationType.payment,
+        isRead: true,
+      ),
+    ];
+  }
+}
